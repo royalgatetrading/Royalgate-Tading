@@ -1,0 +1,396 @@
+/* Global styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.6;
+  color: #111827;
+  background: #f3f4f6;
+}
+
+/* Layout helper */
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Top bar & nav */
+.topbar {
+  background: #0b1120;           /* dark navy */
+  color: #fff;
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+}
+
+.brand-text h1 {
+  font-size: 20px;
+  margin-bottom: 2px;
+}
+
+.tagline {
+  font-size: 12px;
+  opacity: 0.9;
+  color: #e5e7eb;
+}
+
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.main-nav a {
+  color: #e5e7eb;
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.main-nav a:hover {
+  border-color: #fbbf24; /* gold */
+  background: rgba(251, 191, 36, 0.1);
+}
+
+/* Hero */
+.hero {
+  background: radial-gradient(circle at top left, #fbbf24, #1d4ed8);
+  color: #fff;
+  padding: 60px 0;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-text {
+  max-width: 700px;
+  text-align: left;
+}
+
+.hero-text h2 {
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+.hero-text p {
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.hero-note {
+  font-size: 13px;
+  opacity: 0.95;
+}
+
+/* Sections */
+.section {
+  padding: 50px 0;
+  background: #f3f4f6;
+}
+
+.section-alt {
+  background: #ffffff;
+}
+
+.section-title {
+  font-size: 24px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.section-subtitle {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: 14px;
+  border: 1px solid transparent;
+  transition: 0.2s ease;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: #fbbf24;
+  color: #111827;
+  border-color: #fbbf24;
+  font-weight: 600;
+}
+
+.btn.primary:hover {
+  background: #f59e0b;
+  border-color: #f59e0b;
+}
+
+.btn.secondary {
+  background: #ffffff;
+  color: #1d4ed8;
+  border-color: #ffffff;
+  font-weight: 500;
+}
+
+.btn.secondary:hover {
+  background: #e5e7eb;
+  border-color: #e5e7eb;
+}
+
+/* Product grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.06);
+  border-top: 3px solid #1d4ed8;
+}
+
+.product-card h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #1d4ed8;
+}
+
+.product-card ul {
+  list-style: disc;
+  padding-left: 18px;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* Featured products */
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 10px;
+}
+
+.featured-item {
+  background: #f9fafb;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+  border: 1px solid #e5e7eb;
+}
+
+.featured-image {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 10px;
+  background: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.featured-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.featured-item h3 {
+  font-size: 16px;
+  margin-bottom: 4px;
+  color: #111827;
+}
+
+.featured-item p {
+  font-size: 13px;
+  color: #4b5563;
+}
+
+/* Features */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.feature-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 18px;
+  border: 1px solid #e5e7eb;
+}
+
+.feature-card h3 {
+  margin-bottom: 8px;
+  font-size: 16px;
+  color: #1d4ed8;
+}
+
+.feature-card p {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* Steps */
+.steps-list {
+  list-style: decimal;
+  padding-left: 20px;
+  font-size: 14px;
+  max-width: 600px;
+  margin: 0 auto 25px;
+  color: #374151;
+}
+
+.steps-list li {
+  margin-bottom: 8px;
+}
+
+/* CTA */
+.cta-box {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  background: linear-gradient(135deg, #1d4ed8, #0ea5e9);
+  color: #f9fafb;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Contact */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.contact-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 18px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.social-list {
+  list-style: none;
+  margin-top: 8px;
+}
+
+.social-list li {
+  margin-bottom: 4px;
+}
+
+.contact-note {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 20px;
+  color: #4b5563;
+}
+
+/* Floating WhatsApp button */
+.floating-whatsapp {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  background: #22c55e;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-size: 14px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.5);
+  z-index: 20;
+}
+
+.floating-whatsapp:hover {
+  background: #16a34a;
+}
+
+/* Footer */
+.footer {
+  background: #020617;
+  color: #9ca3af;
+  padding: 14px 0;
+  font-size: 13px;
+}
+
+.footer-inner {
+  text-align: center;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .hero-text h2 {
+    font-size: 22px;
+  }
+
+  .brand-text h1 {
+    font-size: 18px;
+  }
+
+  .main-nav {
+    justify-content: flex-start;
+  }
+
+  .floating-whatsapp {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+}
